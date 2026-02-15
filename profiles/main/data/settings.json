@@ -1,0 +1,44 @@
+{
+    "workbench.iconTheme": "vscode-icons",
+    "git.autofetch": true,
+    "extensions.ignoreRecommendations": true,
+    "workbench.colorTheme": "Evondev Dracula High Contrast",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "files.exclude": {
+        "**/**.exe": true
+    },
+    "vsicons.dontShowNewVersionMessage": true,
+    "dart.flutterSdkPath": "C:\\flutter",
+    "mssql.connections": [
+        {
+            "server": ".",
+            "database": "LOCADORA",
+            "authenticationType": "Integrated",
+            "password": ""
+        }
+    ],
+    "mdb.confirmRunAll": false,
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "python.defaultInterpreterPath": "C:\\Users\\kyran\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    // "python.defaultInterpreterPath": "C:\\Users\\kyran\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "react-native-tools.showUserTips": false,
+    "C_Cpp.default.compilerPath": "gcc.exe",
+    "c-cpp-compile-run.run-in-external-terminal": true,
+    "python.locator": "js",
+    "lldb.suppressUpdateNotifications": true,
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "mdb.mcp.server": "prompt",
+    "syncSettings.confirmSync": true,
+    "syncSettings.crons": {},
+    "syncSettings.resources": [
+
+        "extensions",
+        "keybindings",
+        "settings",
+        "snippets",
+        "uiState"
+    ],
+    "syncSettings.ignoredSettings": []
+}
