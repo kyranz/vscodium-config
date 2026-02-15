@@ -2,7 +2,7 @@
     "workbench.iconTheme": "vscode-icons",
     "git.autofetch": true,
     "extensions.ignoreRecommendations": true,
-    "workbench.colorTheme": "Evondev Dracula High Contrast",
+    "workbench.colorTheme": "Sweet Dracula",
     "diffEditor.ignoreTrimWhitespace": false,
     "files.exclude": {
         "**/**.exe": true

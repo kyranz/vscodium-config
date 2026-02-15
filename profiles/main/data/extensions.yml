@@ -18,16 +18,10 @@ enabled:
     uuid: 0c9f60fd-5588-42f7-9176-e80c3ae111ec
   - id: dsznajder.es7-react-js-snippets
     uuid: 19804510-b475-4dae-b0f7-6ca08fd1af0c
-  - id: evondev.dracula-high-contrast
-    uuid: 7c2f263b-00aa-4779-9a54-590199535879
-  - id: fabiospampinato.vscode-diff
-    uuid: 4fedf6ae-1b56-4726-9f7f-e9592a6d4804
   - id: fill-labs.dependi
     uuid: 456278dd-7f50-4cbe-8314-ab06540c1057
   - id: KevinRose.vsc-python-indent
     uuid: f3cbfb84-b1e1-40ff-b70f-877253461260
-  - id: lorenzopirro.rust-flash-snippets
-    uuid: be86ab72-7be0-4726-bbcd-339fa85c54e1
   - id: mark-wiemer.vscode-autohotkey-plus-plus
     uuid: cf96e3c7-3b07-4403-acc9-2b6299ba7877
   - id: mongodb.mongodb-vscode
@@ -42,8 +36,6 @@ enabled:
     uuid: 4ad0ce32-ff3f-49f0-83b5-93e5dc00cfff
   - id: ms-python.python
     uuid: f1f59ae4-9318-4f3c-a9b5-81b2eaa5f8a5
-  - id: ms-python.vscode-pylance
-    uuid: 364d2426-116a-433a-a5d8-a5098dc3afbd
   - id: ms-python.vscode-python-envs
     uuid: b41d8e8a-b6d4-4202-8f07-7189bdda81be
   - id: ms-toolsai.jupyter
@@ -56,8 +48,6 @@ enabled:
     uuid: ab4fb32a-befb-4102-adf9-1652d0cd6a5e
   - id: ms-toolsai.vscode-jupyter-slideshow
     uuid: e153ca70-b543-4865-b4c5-b31d34185948
-  - id: ms-vscode.cpptools
-    uuid: 690b692e-e8a9-493f-b802-8089d50ac1b2
   - id: ms-vscode.hexeditor
     uuid: cc7d2112-5178-4472-8e0e-25dced95e7f0
   - id: ms-vscode.powershell
@@ -68,16 +58,16 @@ enabled:
     uuid: 121396ad-85a1-45ec-9fd1-d95028a847f5
   - id: njpwerner.autodocstring
     uuid: 2d6fea35-f68e-461d-9b7b-5cd05be99451
-  - id: omthemes.omthemes
-    uuid: c471cc0c-80b0-4751-ba3f-2b15152444e3
+  - id: nonylene.dark-molokai-theme
+    uuid: 72172258-40a8-40e0-82b8-e332a677ae16
   - id: PKief.material-icon-theme
     uuid: 5db78037-f674-459f-a236-db622c427c5b
+  - id: PROxZIMA.sweetdracula
+    uuid: c499a94d-a1f3-4d95-8284-985e07034bea
   - id: ritwickdey.LiveServer
     uuid: 46cc5bbd-b098-4568-9b87-f91e07d26f2d
   - id: rust-lang.rust-analyzer
     uuid: 06574cb4-e5dc-4631-8174-a543a4533621
-  - id: thqby.vscode-autohotkey2-lsp
-    uuid: 602ce52a-5c3f-4c52-9173-40f68c29d81b
   - id: tomoki1207.pdf
     uuid: 6db08635-0c6a-45ba-9a4b-8c3e192c63c2
   - id: vadimcn.vscode-lldb

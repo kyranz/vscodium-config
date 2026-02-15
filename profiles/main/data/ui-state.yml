@@ -15,22 +15,18 @@ ms-python.python: '{"VSCode.ABExp.FeatureData":{"features":["config.github.copil
   (AMD64)]","version":{"raw":"3.12.9","major":3,"minor":12,"patch":9,"build":[],"prerelease":["final","0"]},"companyDisplayName":"PythonCore","displayName":"Python
   3.12.9 64-bit","detailedDisplayName":"Python 3.12.9
   64-bit"},"autoSelectionInterpretersQueriedOnce":true,"SHELL_INTEGRATION_WORKING_KEY_powershellCore":true,"pylanceDefaultPromptMemento":true,"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\USERS\\KYRAN\\DOCUMENTS\\FATEC":true,"PYTHON_GLOBAL_STORAGE_KEYS":[{"key":"remoteWorkspaceFolderKeysForWhichTheCopyIsDone_Key","defaultValue":[]},{"key":"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\USERS\\KYRAN\\DOCUMENTS\\FATEC","defaultValue":false},{"key":"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\USERS\\KYRAN\\DOCUMENTS\\FATEC"},{"key":"isRemoteGlobalSettingCopiedKey","defaultValue":false},{"key":"autoSelectionInterpretersQueriedOnce"},{"key":"PYTHON_ENV_INFO_CACHEv2","defaultValue":[]},{"key":"PYTHON_EXTENSION_GLOBAL_STORAGE_KEYS","defaultValue":[]},{"key":"SHELL_INTEGRATION_WORKING_KEY_powershellCore"},{"key":"preferredGlobalPyInterpreter"},{"key":"VSCode.ABExp.FeatureData","defaultValue":{"features":[]}}],"remoteWorkspaceFolderKeysForWhichTheCopyIsDone_Key":["C:\\USERS\\KYRAN\\DOCUMENTS\\FATEC"],"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\USERS\\KYRAN\\DOCUMENTS\\FATEC":"C:\\Users\\Kyran\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"}'
-ms-python.vscode-pylance: '{"VSCode.ABExp.FeatureData":{"features":["config.github.copilot.nextEditSuggestions.enabled","copilotchat.disableReplaceStringHealing","copilotchat.enableNesInSettings","copilotchat.hiddenModelBEditTool","copilot_ci","cveremediatoragentenabledcf","ideenablecopilotsemanticsearchcf","livesharecontinuousaacf","mindaroBinariesVersion","mygroupA","test-ai-12cf","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368cf:30146710;binariesv615:30325510;copilot_t_ci:31333650;6518g693:31436602;aj953862:31281341;4f60g487:31327383;6abeh943:31336334;3efgi100_wstrepl:31403338;ec5jj548:31422691;cp_cls_c_966_ss:31446431;cp_cls_c_1081:31443829;nes-set-to-on:31441941;","configs":[{"Id":"vscode","Parameters":{"config.github.copilot.nextEditSuggestions.enabled":true,"copilotchat.disableReplaceStringHealing":true,"copilotchat.enableNesInSettings":true,"copilotchat.hiddenModelBEditTool":"with_replace_string","copilot_ci":true,"cveremediatoragentenabled":false,"ideenablecopilotsemanticsearch":false,"livesharecontinuousaa":false,"mindaroBinariesVersion":"1.0.20210615.1","mygroupA":"A","test-ai-12":false,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]}}'
 ms-toolsai.jupyter: '{"VSCode.ABExp.FeatureData":{"features":["config.github.copilot.nextEditSuggestions.enabled","config.python.locator","config.python.useEnvironmentsExtensioncf","copilotchat.disableReplaceStringHealing","copilotchat.enableNesInSettings","copilotchat.hiddenModelBEditTool","copilotchat.ruffDiagnosticsCookbook","copilot_ci","cveremediatoragentenabledcf","ideenablecopilotsemanticsearchcf","livesharecontinuousaacf","mindaroBinariesVersion","mygroupA","test-ai-12cf","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368cf:30146710;binariesv615:30325510;nativeloc1:31344060;copilot_t_ci:31333650;pythonrdcb7:31342333;6518g693:31436602;aj953862:31281341;4f60g487:31327383;6abeh943:31336334;envsdeactivate2:31353495;3efgi100_wstrepl:31403338;ec5jj548:31422691;cp_cls_c_966_ss:31446431;cp_cls_c_1081:31443829;nes-set-to-on:31441941;","configs":[{"Id":"vscode","Parameters":{"config.github.copilot.nextEditSuggestions.enabled":true,"config.python.locator":"native","config.python.useEnvironmentsExtension":false,"copilotchat.disableReplaceStringHealing":true,"copilotchat.enableNesInSettings":true,"copilotchat.hiddenModelBEditTool":"with_replace_string","copilotchat.ruffDiagnosticsCookbook":true,"copilot_ci":true,"cveremediatoragentenabled":false,"ideenablecopilotsemanticsearch":false,"livesharecontinuousaa":false,"mindaroBinariesVersion":"1.0.20210615.1","mygroupA":"A","test-ai-12":false,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"CACHE_KEY_FOR_JUPYTER_KERNELSPEC_ROOT_PATH.":"file:///c%3A/Users/Kyran/AppData/Roaming/jupyter/kernels","INTERPRETER_PATH_WAS_SELECTED_FOR_JUPYTER_SERVER":true}'
-ms-vscode.cpptools: '{"CPP.1.23.6.Progress":300,"CPP.1.23.6.ignoreMismatchedCompatibleVsix":false,"CPP.migratedInsiders":false,"CPP.machineId":"45611665d325c6e6fa8848a72ec23263b62691d4b0f045d1552f525b69e2ef4e","CPP.1.23.6.checkForConflictingExtensions":false,"CPP.lastWorkspaceFallbackEncoding":"utf8","VSCode.ABExp.FeatureData":{"features":["config.github.copilot.nextEditSuggestions.enabled","copilotchat.disableReplaceStringHealing","copilotchat.enableNesInSettings","copilotchat.hiddenModelBEditTool","copilot_ci","cveremediatoragentenabledcf","ideenablecopilotsemanticsearchcf","livesharecontinuousaacf","mindaroBinariesVersion","mygroupA","test-ai-12cf","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368cf:30146710;binariesv615:30325510;copilot_t_ci:31333650;6518g693:31436602;aj953862:31281341;4f60g487:31327383;6abeh943:31336334;3efgi100_wstrepl:31403338;ec5jj548:31422691;cp_cls_c_966_ss:31446431;cp_cls_c_1081:31443829;nes-set-to-on:31441941;","configs":[{"Id":"vscode","Parameters":{"config.github.copilot.nextEditSuggestions.enabled":true,"copilotchat.disableReplaceStringHealing":true,"copilotchat.enableNesInSettings":true,"copilotchat.hiddenModelBEditTool":"with_replace_string","copilot_ci":true,"cveremediatoragentenabled":false,"ideenablecopilotsemanticsearch":false,"livesharecontinuousaa":false,"mindaroBinariesVersion":"1.0.20210615.1","mygroupA":"A","test-ai-12":false,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"CPP.referencesGroupByFile":false,"CPP.1.24.5.Progress":300,"CPP.1.24.5.ignoreMismatchedCompatibleVsix":false,"CPP.1.24.5.checkForConflictingExtensions":false,"CPP.1.26.3.Progress":300,"CPP.1.26.3.ignoreMismatchedCompatibleVsix":false,"CPP.1.26.3.checkForConflictingExtensions":false,"CPP.1.26.4.Progress":300,"CPP.1.26.4.ignoreMismatchedCompatibleVsix":false,"CPP.1.26.4.checkForConflictingExtensions":false,"CPP.1.26.5.Progress":300,"CPP.1.26.5.ignoreMismatchedCompatibleVsix":false,"CPP.1.26.5.checkForConflictingExtensions":false,"CPP.1.27.7.Progress":300,"CPP.1.27.7.ignoreMismatchedCompatibleVsix":false,"CPP.1.27.7.checkForConflictingExtensions":false,"CPP.1.27.7.IntelliSenseProgress":1000,"CPP.1.29.3.Progress":300,"CPP.1.29.3.ignoreMismatchedCompatibleVsix":false,"CPP.1.29.3.checkForConflictingExtensions":false}'
 ritwickdey.LiveServer: '{"liveServer.setup.version":"5.7.9"}'
 vadimcn.vscode-lldb: '{"lastLaunchedVersion":"1.11.4"}'
 vscode-icons-team.vscode-icons: '{"vsicons":{"version":"12.17.0","status":2,"welcomeShown":true}}'
-workbench.activity.pinnedViewlets2: '[{"id":"workbench.view.explorer","pinned":true,"visible":true,"order":0},{"id":"workbench.view.search","pinned":true,"visible":true,"order":1},{"id":"workbench.view.scm","pinned":true,"visible":true,"order":2},{"id":"workbench.view.debug","pinned":true,"visible":true,"order":3},{"id":"workbench.view.extensions","pinned":true,"visible":true,"order":4},{"id":"workbench.view.remote","pinned":true,"visible":false,"order":4},{"id":"workbench.view.chat.sessions","pinned":false,"visible":false,"order":6},{"id":"workbench.view.extension.test","pinned":true,"visible":true,"order":6},{"id":"workbench.view.extension.references-view","pinned":false,"visible":false,"order":7},{"id":"workbench.view.extension.cmake__viewContainer","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.CppRenameActivityBar","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.jupyter","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.containersView","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.python","pinned":true,"visible":false,"order":11},{"id":"workbench.view.extension.PowerShell","pinned":false,"visible":true,"order":14},{"id":"workbench.view.extension.PowerShellCommandExplorer","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.codeui","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.mongoDB","pinned":false,"visible":true,"order":9},{"id":"workbench.view.extension.flutter","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.dataworkspace","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.objectExplorer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.package-explorer","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.hexExplorer","pinned":true,"visible":false,"order":13},{"id":"workbench.view.extension.rustSyntaxTreeContainer","pinned":true,"visible":false,"order":15},{"id":"workbench.panel.chatSidebar","pinned":true,"visible":false,"order":100},{"id":"workbench.view.extension.dockerView","pinned":true,"visible":false,"order":8},{"id":"workbench.view.sync","pinned":true,"visible":false},{"id":"workbench.view.editSessions","pinned":true,"visible":false},{"id":"userDataProfiles","pinned":true,"visible":false}]'
+workbench.activity.pinnedViewlets2: '[{"id":"workbench.view.explorer","pinned":true,"visible":true,"order":0},{"id":"workbench.view.search","pinned":true,"visible":true,"order":1},{"id":"workbench.view.scm","pinned":true,"visible":true,"order":2},{"id":"workbench.view.debug","pinned":true,"visible":true,"order":3},{"id":"workbench.view.extensions","pinned":true,"visible":true,"order":4},{"id":"workbench.view.remote","pinned":true,"visible":false,"order":4},{"id":"workbench.view.chat.sessions","pinned":false,"visible":false,"order":6},{"id":"workbench.view.extension.test","pinned":true,"visible":true,"order":6},{"id":"workbench.view.extension.references-view","pinned":false,"visible":false,"order":7},{"id":"workbench.view.extension.cmake__viewContainer","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.CppRenameActivityBar","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.jupyter","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.containersView","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.python","pinned":true,"visible":false,"order":13},{"id":"workbench.view.extension.PowerShell","pinned":false,"visible":true,"order":14},{"id":"workbench.view.extension.PowerShellCommandExplorer","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.codeui","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.mongoDB","pinned":false,"visible":true,"order":12},{"id":"workbench.view.extension.flutter","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.dataworkspace","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.objectExplorer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.package-explorer","pinned":true,"visible":false,"order":11},{"id":"workbench.view.extension.hexExplorer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.rustSyntaxTreeContainer","pinned":true,"visible":false,"order":15},{"id":"workbench.panel.chatSidebar","pinned":true,"visible":false,"order":100},{"id":"workbench.view.extension.dockerView","pinned":true,"visible":false,"order":8},{"id":"workbench.view.sync","pinned":true,"visible":false},{"id":"workbench.view.editSessions","pinned":true,"visible":false},{"id":"userDataProfiles","pinned":true,"visible":false}]'
 workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   \"themeIcon\":{\"id\":\"explorer-view-icon\"},\"name\":\"Explorer\",\"isBuilt\
   in\":true,\"views\":[{},{},{},{\"when\":\"timelineHasProvider\"},{\"when\":\"\
-  npm:showScriptExplorer\"},{\"when\":\"config.rust-analyzer.showDependenciesEx\
-  plorer &&
-  inRustProject\"}]},{\"id\":\"workbench.view.search\",\"themeIcon\":{\"id\":\"\
-  search-view-icon\"},\"name\":\"Search\",\"isBuiltin\":true,\"views\":[{}]},{\
-  \"id\":\"workbench.view.scm\",\"themeIcon\":{\"id\":\"source-control-view-icon\
-  \"},\"name\":\"Source
+  npm:showScriptExplorer\"}]},{\"id\":\"workbench.view.search\",\"themeIcon\":{\
+  \"id\":\"search-view-icon\"},\"name\":\"Search\",\"isBuiltin\":true,\"views\"\
+  :[{}]},{\"id\":\"workbench.view.scm\",\"themeIcon\":{\"id\":\"source-control-\
+  view-icon\"},\"name\":\"Source
   Control\",\"isBuiltin\":true,\"views\":[{\"when\":\"scm.providerCount &&
   scm.providerCount != '0'\"},{},{\"when\":\"scm.historyProviderCount &&
   scm.historyProviderCount !=
@@ -47,15 +43,13 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   jsDebugHasExcludedCallers && debugType == 'pwa-extensionHost' ||
   jsDebugHasExcludedCallers && debugType == 'pwa-msedge' ||
   jsDebugHasExcludedCallers && debugType ==
-  'pwa-node'\"},{\"when\":\"jsDebugNetworkAvailable\"},{\"when\":\"cpptools.ena\
-  bleSshTargetsView\"},{\"when\":\"debugType == 'lldb'\"},{\"when\":\"debugType
-  ==
-  'lldb'\"}]},{\"id\":\"workbench.view.extensions\",\"themeIcon\":{\"id\":\"ext\
-  ensions-view-icon\"},\"name\":\"Extensions\",\"isBuiltin\":true,\"views\":[{\
-  \"when\":\"defaultExtensionViews && extensionsGalleryStatus == 'accessDenied'
-  || defaultExtensionViews && extensionsGalleryStatus == 'requiresSignIn' ||
-  searchMarketplaceExtensions && extensionsGalleryStatus == 'accessDenied' ||
-  searchMarketplaceExtensions && extensionsGalleryStatus ==
+  'pwa-node'\"},{\"when\":\"jsDebugNetworkAvailable\"}]},{\"id\":\"workbench.vi\
+  ew.extensions\",\"themeIcon\":{\"id\":\"extensions-view-icon\"},\"name\":\"Ex\
+  tensions\",\"isBuiltin\":true,\"views\":[{\"when\":\"defaultExtensionViews &&
+  extensionsGalleryStatus == 'accessDenied' || defaultExtensionViews &&
+  extensionsGalleryStatus == 'requiresSignIn' || searchMarketplaceExtensions &&
+  extensionsGalleryStatus == 'accessDenied' || searchMarketplaceExtensions &&
+  extensionsGalleryStatus ==
   'requiresSignIn'\"},{\"when\":\"defaultExtensionViews\"},{\"when\":\"searchEx\
   tensionUpdates ||
   searchOutdatedExtensions\"},{\"when\":\"recommendedExtensions &&
@@ -68,16 +62,18 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   hasInstalledExtensions\"},{\"when\":\"defaultExtensionViews &&
   hasInstalledMcpServers &&
   !chatSetupHidden\"},{\"when\":\"config.chat.mcp.gallery.enabled &&
-  defaultExtensionViews && !chatSetupHidden && !hasInstalledMcpServers &&
-  mcpServersGalleryStatus == 'available' || config.chat.mcp.gallery.serviceUrl
-  && defaultExtensionViews && !chatSetupHidden && !hasInstalledMcpServers &&
-  mcpServersGalleryStatus == 'available' || defaultExtensionViews &&
-  !chatSetupHidden && !hasInstalledMcpServers && mcpServersGalleryStatus ==
-  'available' && productQualityType !=
+  defaultExtensionViews && !chatSetupHidden && !config.chat.disableAIFeatures &&
+  !hasInstalledMcpServers && mcpServersGalleryStatus == 'available' ||
+  config.chat.mcp.gallery.serviceUrl && defaultExtensionViews &&
+  !chatSetupHidden && !config.chat.disableAIFeatures && !hasInstalledMcpServers
+  && mcpServersGalleryStatus == 'available' || defaultExtensionViews &&
+  !chatSetupHidden && !config.chat.disableAIFeatures && !hasInstalledMcpServers
+  && mcpServersGalleryStatus == 'available' && productQualityType !=
   'stable'\"},{\"when\":\"defaultExtensionViews && !chatSetupHidden &&
-  !config.chat.mcp.gallery.enabled && !config.chat.mcp.gallery.serviceUrl &&
-  !hasInstalledMcpServers && mcpServersGalleryStatus == 'available' &&
-  productQualityType == 'stable'\"},{\"when\":\"defaultExtensionViews &&
+  !config.chat.disableAIFeatures && !config.chat.mcp.gallery.enabled &&
+  !config.chat.mcp.gallery.serviceUrl && !hasInstalledMcpServers &&
+  mcpServersGalleryStatus == 'available' && productQualityType ==
+  'stable'\"},{\"when\":\"defaultExtensionViews &&
   hasInstalledExtensions\"},{\"when\":\"hasGallery &&
   searchMarketplaceExtensions\"},{\"when\":\"installedExtensions ||
   searchInstalledExtensions\"},{\"when\":\"searchEnabledExtensions\"},{\"when\":\
@@ -106,71 +102,59 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   0\"},{\"when\":\"testing.isTestCoverageOpen\"}]},{\"id\":\"workbench.view.ext\
   ension.references-view\",\"themeIcon\":{\"id\":\"references\"},\"name\":\"Ref\
   erences\",\"isBuiltin\":false,\"views\":[{\"when\":\"reference-list.isActive\
-  \"},{\"when\":\"cpptools.hasReferencesResults\"}]},{\"id\":\"workbench.view.e\
-  xtension.cmake__viewContainer\",\"isBuiltin\":false},{\"id\":\"workbench.view\
-  .extension.CppRenameActivityBar\",\"isBuiltin\":false},{\"id\":\"workbench.vi\
-  ew.extension.jupyter\",\"themeIcon\":{\"id\":\"notebook\"},\"name\":\"Jupyter\
-  \",\"isBuiltin\":false,\"views\":[]},{\"id\":\"workbench.view.extension.conta\
-  inersView\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/ms-azu\
-  retools.vscode-containers-2.4.1/resources/ContainerTools.svg\",\"scheme\":\"f\
-  ile\"},\"name\":\"Containers\",\"isBuiltin\":false,\"views\":[{},{},{},{},{},\
-  {},{}]},{\"id\":\"workbench.view.extension.python\",\"iconUrl\":{\"$mid\":1,\
-  \"path\":\"%%EXTENSION_DATA_PATH%%/ms-python.vscode-python-envs-1.16.0-win32-\
-  x64/files/logo.svg\",\"scheme\":\"file\"},\"name\":\"Python\",\"isBuiltin\":f\
-  alse,\"views\":[{\"when\":\"config.python.useEnvironmentsExtension\"},{\"when\
-  \":\"config.python.useEnvironmentsExtension\"}]},{\"id\":\"workbench.view.ext\
-  ension.PowerShell\",\"themeIcon\":{\"id\":\"terminal-powershell\"},\"name\":\
-  \"PowerShell\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.powershell.s\
-  ideBar.CommandExplorerVisibility\"}]},{\"id\":\"workbench.view.extension.Powe\
-  rShellCommandExplorer\",\"isBuiltin\":false},{\"id\":\"workbench.view.extensi\
-  on.codeui\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.mongoDB\",\
-  \"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/mongodb.mongodb-vs\
-  code-1.14.6/images/sidebar-leaf.svg\",\"scheme\":\"file\"},\"name\":\"MongoDB\
-  \",\"isBuiltin\":false,\"views\":[{\"when\":\"config.mdb.showMongoDBConnectio\
-  nExplorer\"},{\"when\":\"config.mdb.showMongoDBPlaygrounds\"},{\"when\":\"con\
-  fig.mdb.showMongoDBHelpExplorer\"}]},{\"id\":\"workbench.view.extension.flutt\
-  er\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.dataworkspace\",\
-  \"isBuiltin\":false},{\"id\":\"workbench.view.extension.objectExplorer\",\"is\
-  Builtin\":false},{\"id\":\"workbench.view.extension.package-explorer\",\"icon\
-  Url\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/donjayamanne.python-envi\
-  ronment-manager-1.2.7/resources/logo.svg\",\"scheme\":\"file\"},\"name\":\"Py\
-  thon\",\"isBuiltin\":false,\"views\":[{\"when\":\"workspaceFolderCount >=
+  \"}]},{\"id\":\"workbench.view.extension.cmake__viewContainer\",\"isBuiltin\"\
+  :false},{\"id\":\"workbench.view.extension.CppRenameActivityBar\",\"isBuiltin\
+  \":false},{\"id\":\"workbench.view.extension.jupyter\",\"themeIcon\":{\"id\":\
+  \"notebook\"},\"name\":\"Jupyter\",\"isBuiltin\":false,\"views\":[]},{\"id\":\
+  \"workbench.view.extension.containersView\",\"iconUrl\":{\"$mid\":1,\"path\":\
+  \"%%EXTENSION_DATA_PATH%%/ms-azuretools.vscode-containers-2.3.0-universal/res\
+  ources/ContainerTools.svg\",\"scheme\":\"file\"},\"name\":\"Containers\",\"is\
+  Builtin\":false,\"views\":[{},{},{},{},{},{},{}]},{\"id\":\"workbench.view.ex\
+  tension.python\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/m\
+  s-python.vscode-python-envs-1.16.0-universal/files/logo.svg\",\"scheme\":\"fi\
+  le\"},\"name\":\"Python\",\"isBuiltin\":false,\"views\":[]},{\"id\":\"workben\
+  ch.view.extension.PowerShell\",\"themeIcon\":{\"id\":\"terminal-powershell\"},\
+  \"name\":\"PowerShell\",\"isBuiltin\":false,\"views\":[]},{\"id\":\"workbench\
+  .view.extension.PowerShellCommandExplorer\",\"isBuiltin\":false},{\"id\":\"wo\
+  rkbench.view.extension.codeui\",\"isBuiltin\":false},{\"id\":\"workbench.view\
+  .extension.mongoDB\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH\
+  %%/mongodb.mongodb-vscode-1.14.2-universal/images/sidebar-leaf.svg\",\"scheme\
+  \":\"file\"},\"name\":\"MongoDB\",\"isBuiltin\":false,\"views\":[{\"when\":\"\
+  config.mdb.showMongoDBConnectionExplorer\"},{\"when\":\"config.mdb.showMongoD\
+  BPlaygrounds\"},{\"when\":\"config.mdb.showMongoDBHelpExplorer\"}]},{\"id\":\
+  \"workbench.view.extension.flutter\",\"isBuiltin\":false},{\"id\":\"workbench\
+  .view.extension.dataworkspace\",\"isBuiltin\":false},{\"id\":\"workbench.view\
+  .extension.objectExplorer\",\"isBuiltin\":false},{\"id\":\"workbench.view.ext\
+  ension.package-explorer\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA\
+  _PATH%%/donjayamanne.python-environment-manager-1.2.7-universal/resources/log\
+  o.svg\",\"scheme\":\"file\"},\"name\":\"Python\",\"isBuiltin\":false,\"views\
+  \":[{\"when\":\"workspaceFolderCount >=
   1\"},{}]},{\"id\":\"workbench.view.extension.hexExplorer\",\"iconUrl\":{\"$mid\
-  \":1,\"path\":\"%%EXTENSION_DATA_PATH%%/ms-vscode.hexeditor-1.11.1/panel-icon\
-  .svg\",\"scheme\":\"file\"},\"name\":\"Hex
+  \":1,\"path\":\"%%EXTENSION_DATA_PATH%%/ms-vscode.hexeditor-1.11.1-universal/\
+  panel-icon.svg\",\"scheme\":\"file\"},\"name\":\"Hex
   Editor\",\"isBuiltin\":false,\"views\":[{\"when\":\"hexEditor:showSidebarInsp\
   ector\"}]},{\"id\":\"workbench.view.extension.rustSyntaxTreeContainer\",\"the\
   meIcon\":{\"id\":\"list-tree\"},\"name\":\"Rust Syntax
-  Tree\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.rust-analyzer.showSy\
-  ntaxTree &&
-  inRustProject\"}]},{\"id\":\"workbench.panel.chatSidebar\",\"isBuiltin\":fals\
-  e},{\"id\":\"workbench.view.extension.dockerView\",\"name\":\"Docker\",\"isBu\
-  iltin\":false},{\"id\":\"workbench.view.sync\",\"themeIcon\":{\"id\":\"settin\
-  gs-sync-view-icon\"},\"name\":\"Settings
-  Sync\",\"isBuiltin\":true,\"views\":[{\"when\":\"enableSyncConflictsView &&
-  hasConflicts\"},{\"when\":\"enableSyncActivityViews &&
-  userDataSyncAccountStatus == 'available' && syncStatus !=
-  'uninitialized'\"},{\"when\":\"enableSyncActivityViews &&
-  userDataSyncAccountStatus == 'available' && syncStatus !=
-  'uninitialized'\"},{\"when\":\"enableSyncActivityViews &&
-  userDataSyncAccountStatus == 'available' && syncStatus !=
-  'uninitialized'\"},{\"when\":\"enableSyncActivityViews\"},{\"when\":\"enableS\
-  yncActivityViews\"}]},{\"id\":\"workbench.view.editSessions\",\"themeIcon\":{\
-  \"id\":\"edit-sessions-view-icon\"},\"name\":\"Cloud
-  Changes\",\"isBuiltin\":true,\"views\":[]},{\"id\":\"userDataProfiles\",\"isB\
-  uiltin\":false}]"
+  Tree\",\"isBuiltin\":false,\"views\":[]},{\"id\":\"workbench.panel.chatSidebar\
+  \",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.dockerView\",\"name\
+  \":\"Docker\",\"isBuiltin\":false},{\"id\":\"workbench.view.sync\",\"name\":\
+  \"Settings
+  Sync\",\"isBuiltin\":false},{\"id\":\"workbench.view.editSessions\",\"name\":\
+  \"Cloud
+  Changes\",\"isBuiltin\":false},{\"id\":\"userDataProfiles\",\"isBuiltin\":fal\
+  se}]"
 workbench.activityBar.hidden: "false"
 workbench.activityBar.location: default
-workbench.auxiliaryBar.empty: "false"
+workbench.auxiliaryBar.empty: "true"
 workbench.auxiliaryBar.lastNonMaximizedSize: "300"
 workbench.auxiliarybar.pinnedPanels: '[{"id":"workbench.viewContainer.agentSessions","pinned":true,"visible":false,"order":6},{"id":"workbench.panel.chatEditing","pinned":true,"visible":false,"order":101},{"id":"workbench.panel.chat","pinned":true,"visible":false,"order":1}]'
 workbench.auxiliarybar.placeholderPanels: '[{"id":"workbench.viewContainer.agentSessions","name":"Agents","isBuiltin":false},{"id":"workbench.panel.chatEditing","name":"Copilot
-  Edits","isBuiltin":false},{"id":"workbench.panel.chat","themeIcon":{"id":"chat-view-icon"},"name":"Chat","isBuiltin":true,"views":[{"when":"chatExtensionInvalid
-  || chatPanelParticipantRegistered || !chatSetupDisabled &&
-  !chatSetupHidden"}]}]'
+  Edits","isBuiltin":false},{"id":"workbench.panel.chat","themeIcon":{"id":"chat-view-icon"},"name":"Chat","isBuiltin":true,"views":[{"when":"chatPanelParticipantRegistered
+  && !chatExtensionInvalid && !chatSetupDisabled && !chatSetupHidden &&
+  !config.chat.disableAIFeatures"}]}]'
 workbench.auxiliaryBar.size: "400"
 workbench.chat.hideMovedChatWelcomeView: "true"
-workbench.editor.languageDetectionOpenedLanguages.global: '[["code-text-binary",true],["json",true],["c",true],["python",true],["markdown",true],["html",true],["javascript",true],["plaintext",true],["jsonc",true],["yaml",true]]'
+workbench.editor.languageDetectionOpenedLanguages.global: '[["code-text-binary",true],["json",true],["c",true],["python",true],["markdown",true],["html",true],["javascript",true],["jsonc",true],["plaintext",true],["yaml",true]]'
 workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":false},{"id":"timeline","isHidden":false},{"id":"workbench.explorer.openEditorsView","isHidden":true},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"npm","isHidden":true},{"id":"dartDependencyTree","isHidden":false},{"id":"cell-tag","isHidden":false},{"id":"rustDependencies","isHidden":false}]'
 workbench.panel.alignment: center
 workbench.panel.chat.hidden: '[{"id":"workbench.panel.chat.view.copilot","isHidden":false}]'
@@ -182,9 +166,7 @@ workbench.panel.output.hidden: '[{"id":"workbench.panel.output","isHidden":false
 workbench.panel.pinnedPanels: '[{"id":"workbench.panel.markers","pinned":true,"visible":true,"order":0},{"id":"workbench.panel.output","pinned":true,"visible":true,"order":1},{"id":"workbench.panel.repl","pinned":true,"visible":true,"order":2},{"id":"workbench.panel.testResults","pinned":true,"visible":false,"order":3},{"id":"terminal","pinned":true,"visible":true,"order":3},{"id":"~remote.forwardedPortsContainer","pinned":true,"visible":true,"order":5},{"id":"workbench.view.extension.jupyter-variables","pinned":true,"visible":false,"order":6},{"id":"refactorPreview","pinned":true,"visible":false}]'
 workbench.panel.placeholderPanels: '[{"id":"workbench.panel.markers","themeIcon":{"id":"markers-view-icon"},"name":"Problems","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.output","themeIcon":{"id":"output-view-icon"},"name":"Output","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.repl","themeIcon":{"id":"debug-console-view-icon"},"name":"Debug
   Console","isBuiltin":true,"views":[{"when":"debuggersAvailable"}]},{"id":"workbench.panel.testResults","themeIcon":{"id":"test-results-icon"},"name":"Test
-  Results","isBuiltin":true,"views":[{"when":"testing.hasAnyResults"}]},{"id":"terminal","themeIcon":{"id":"terminal-view-icon"},"name":"Terminal","isBuiltin":true,"views":[{}]},{"id":"~remote.forwardedPortsContainer","themeIcon":{"id":"ports-view-icon"},"name":"Ports","isBuiltin":true,"views":[]},{"id":"workbench.view.extension.jupyter-variables","themeIcon":{"id":"notebook"},"name":"Jupyter","isBuiltin":false,"views":[{"when":"jupyter.hasNativeNotebookOrInteractiveWindowOpen"},{"when":"jupyter.hasNativeNotebookOrInteractiveWindowOpen
-  &&
-  jupyter:showTagsExplorer"}]},{"id":"refactorPreview","themeIcon":{"id":"refactor-preview-view-icon"},"name":"Refactor
+  Results","isBuiltin":true,"views":[{"when":"testing.hasAnyResults"}]},{"id":"terminal","themeIcon":{"id":"terminal-view-icon"},"name":"Terminal","isBuiltin":true,"views":[{}]},{"id":"~remote.forwardedPortsContainer","themeIcon":{"id":"ports-view-icon"},"name":"Ports","isBuiltin":true,"views":[]},{"id":"workbench.view.extension.jupyter-variables","themeIcon":{"id":"notebook"},"name":"Jupyter","isBuiltin":false,"views":[{"when":"jupyter.hasNativeNotebookOrInteractiveWindowOpen"}]},{"id":"refactorPreview","themeIcon":{"id":"refactor-preview-view-icon"},"name":"Refactor
   Preview","isBuiltin":true,"views":[{"when":"refactorPreview.enabled"}]}]'
 workbench.panel.repl.hidden: '[{"id":"workbench.panel.repl.view","isHidden":false}]'
 workbench.panel.size: "266"
@@ -213,7 +195,7 @@ workbench.view.extension.test.state.hidden: '[{"id":"workbench.view.testing","is
 workbench.view.extensions.state.hidden: '[{"id":"workbench.views.extensions.installed","isHidden":false},{"id":"workbench.views.extensions.workspaceRecommendations","isHidden":false},{"id":"workbench.views.extensions.popular","isHidden":false},{"id":"workbench.views.extensions.otherRecommendations","isHidden":false},{"id":"extensions.recommendedList","isHidden":false},{"id":"workbench.views.extensions.enabled","isHidden":true},{"id":"workbench.views.extensions.disabled","isHidden":true},{"id":"workbench.views.extensions.marketplace","isHidden":false},{"id":"workbench.views.extensions.searchInstalled","isHidden":false},{"id":"workbench.views.extensions.searchEnabled","isHidden":false},{"id":"workbench.views.extensions.searchDisabled","isHidden":false},{"id":"workbench.views.extensions.searchOutdated","isHidden":false},{"id":"workbench.views.extensions.searchBuiltin","isHidden":false},{"id":"workbench.views.extensions.searchWorkspaceUnsupported","isHidden":false},{"id":"workbench.views.extensions.builtinFeatureExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinThemeExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinProgrammingLanguageExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.installed.empty","isHidden":false},{"id":"workbench.views.extensions.deprecatedExtensions","isHidden":false},{"id":"workbench.views.extensions.searchRecentlyUpdated","isHidden":false},{"id":"workbench.views.mcp.installed","isHidden":false},{"id":"workbench.views.mcp.marketplace","isHidden":false},{"id":"workbench.views.extensions.marketplaceAccess","isHidden":false},{"id":"workbench.views.mcp.default.marketplace","isHidden":false},{"id":"workbench.views.mcp.default.welcomeView","isHidden":false},{"id":"workbench.views.mcp.welcomeView","isHidden":false}]'
 workbench.view.remote.state.hidden: '[{"id":"targetsContainers","isHidden":false},{"id":"detailsContainers","isHidden":false},{"id":"devVolumes","isHidden":false},{"id":"sshHosts","isHidden":false},{"id":"targetsWsl","isHidden":false}]'
 workbench.view.search.state.hidden: '[{"id":"workbench.view.search","isHidden":false}]'
-workbench.views.extensions.installed.size: "43"
+workbench.views.extensions.installed.size: "38"
 workbench.welcomePage.hiddenCategories: '["ms-python.python#pythonWelcome","Beginner","Setup","Intermediate","ms-python.python#pythonWelcomeWithDS","ms-toolsai.jupyter#jupyterWelcome","vscode.typescript-language-features#nodejsWelcome","ms-vscode.powershell#PowerShell"]'
 workbench.welcomePage.walkthroughMetadata: '[["ms-azuretools.vscode-docker#dockerStart",{"firstSeen":1719669527460,"stepIDs":["openFolder","openFolderMac","scaffold","buildImage","runContainer","dockerExplorer","pushImage","azDeploy","learn"],"manaullyOpened":false}],["ms-python.python#pythonWelcome",{"firstSeen":1719669527460,"stepIDs":["python.createPythonFolder","python.createPythonFile","python.installPythonWin8","python.installPythonMac","python.installPythonLinux","python.createEnvironment","python.runAndDebug","python.learnMoreWithDS"],"manaullyOpened":false}],["ms-python.python#pythonDataScienceWelcome",{"firstSeen":1719669527460,"stepIDs":["python.installJupyterExt","python.createNewNotebook","python.openInteractiveWindow","python.dataScienceLearnMore"],"manaullyOpened":false}],["ms-toolsai.jupyter#jupyterWelcome",{"firstSeen":1719669527460,"stepIDs":["ipynb.newUntitledIpynb","jupyter.selectKernel","jupyter.exploreAndDebug","jupyter.dataScienceLearnMore"],"manaullyOpened":false}],["ms-vscode.cpptools#cppWelcome",{"firstSeen":1719669527460,"stepIDs":["awaiting.activation.mac","awaiting.activation.linux","awaiting.activation.windows","awaiting.activation.windows10","awaiting.activation.windows11","no.compilers.found.mac","no.compilers.found.linux","no.compilers.found.windows","no.compilers.found.windows10","no.compilers.found.windows11","verify.compiler.mac","verify.compiler.linux","verify.compiler.windows","verify.compiler.windows10","verify.compiler.windows11","create.cpp.file","relaunch.developer.command.prompt.windows","run.project.mac","run.project.linux","run.project.windows","customize.debugging.linux","customize.debugging.windows","customize.debugging.mac"],"manaullyOpened":false}],["ms-vscode.powershell#PowerShell",{"firstSeen":1719669527460,"stepIDs":["install-windows","install-mac","install-linux","file","sessions","ise","terminal","explore"],"manaullyOpened":false}],["msjsdiag.vscode-react-native#RNTGetStarted",{"firstSeen":1719669527460,"stepIDs":["settingUpCommonEnvironment","settingUpExpoEnvironment","settingUpWindowsEnvironment","settingUpMacOsEnvironment","hermesEngine","runAndDebugReactNativeApp","exploreExtensionFeatures"],"manaullyOpened":false}],["rust-lang.rust-analyzer#landing",{"firstSeen":1720716960573,"stepIDs":["docs","faq","changelog","revisit"],"manaullyOpened":false}],["rust-lang.rust-analyzer#faq",{"firstSeen":1720716960573,"stepIDs":["faq1","faq2","faq3"],"manaullyOpened":false}],["ms-azuretools.vscode-containers#containersStart",{"firstSeen":1748723962727,"stepIDs":["chooseContainerRuntime","openFolder","openFolderMac","scaffold","buildImage","runContainer","containerExplorer","pushImage","azDeploy","learn"],"manaullyOpened":false}]]'
 zokugun.cron-tasks: '{"version":"0.2.1"}'
